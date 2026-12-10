@@ -18,6 +18,7 @@ description: 在一个已上线（有 AGENTS.md）的项目里开始和结束一
    有未提交的改动时，先停下问用户怎么处理，不要擅自丢弃或覆盖。
 
 2. **读上下文**（按顺序）：`AGENTS.md` → `docs/PROGRESS.md` → `docs/ARCHITECTURE.md` → `docs/DECISIONS.md`
+   例外：任务是写独立意见（`docs/opinions/<议题>/REQUEST.md`）时，改按 `skills/independent-opinion/SKILL.md`，只读请求列出的材料。
 
 3. **确认任务**：用一两句话复述你理解的任务和打算改动的范围。如果任务和 `DECISIONS.md` 里的决定冲突，先问用户。
 
