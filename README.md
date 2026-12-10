@@ -12,9 +12,15 @@ skills/
 │   └── templates/          # .gitignore、AGENTS.md、docs/* 模板
 ├── agent-session/          # 日常接任务的标准流程（每次干活都用）
 │   └── SKILL.md
-└── pr-review/              # 审查者审查并合并 PR 的标准流程（由 Claude 使用）
+├── pr-review/              # 审查者审查并合并 PR 的标准流程（由 Claude 使用）
+│   └── SKILL.md
+└── independent-opinion/    # 用户要某个 AI 独立提看法时的流程（所有 AI 适用）
     └── SKILL.md
 ```
+
+## 底层原则
+
+- **独立意见**：用户要求某个 AI 独立提出看法时，它的意见不能受任何其他 AI 影响。发请求的一方只给事实材料和问题；被请求的一方在提交前不读其他 AI 的分析、方案和审查意见。流程见 `skills/independent-opinion/SKILL.md`，适用于所有项目。
 
 ## 怎么用：直接复制发给 AI
 
