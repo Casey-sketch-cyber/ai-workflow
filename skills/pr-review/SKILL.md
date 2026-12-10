@@ -21,7 +21,7 @@ description: 审查并合并各项目里其他 AI 提交的 PR 和未合并分�
 
 ## 二、审查每个 PR
 
-独立意见的 PR（分支 `<工具名>/opinion-<议题>`）按 `skills/independent-opinion/SKILL.md` 第三节审查：只核对流程，不改观点。
+议题方案的 PR（分支 `<工具名>/opinion-<议题>`）按 `skills/independent-opinion/SKILL.md` 的阶段三审查：核对阶段一先于阅读他人方案提交、依据可追溯，不改观点；各方阶段二都提交后写合成稿，分歧交用户。
 
 先读仓库根目录的 `AGENTS.md`，以及存在的话：`docs/PROGRESS.md`、`docs/DECISIONS.md`、`docs/TASKS.md`、`docs/PLAN_*.md`。根目录没有 `AGENTS.md` 的仓库不合并任何东西，只在汇报里列出它的 PR。
 
